@@ -8,7 +8,7 @@
   <img src="docs/media/title.gif" alt="HELLSCAPE" width="720">
 </p>
 
-<p align="center"><b><a href="docs/media/trailer/hellscape-trailer.mp4">▶ Watch the trailer (50 s)</a></b></p>
+<p align="center"><b><a href="docs/media/trailer/hellscape-trailer.mp4">▶ Watch the trailer (45 s)</a></b><br>Releasing <b>January 4, 2027</b>. The trailer has flashing lights and gore.</p>
 
 <p align="center"><b><a href="https://guardyangel.itch.io/hellscape">Download HELLSCAPE on itch.io</a></b><br>This repository is the source code and the making-of, not a download.</p>
 
@@ -145,7 +145,7 @@ This repository shows how HELLSCAPE is made. It holds the game's own C# scripts 
 
 ## Status
 
-In development. The current build ends on **TO BE CONTINUED**.
+Releasing **January 4, 2027**. The current build ends on **TO BE CONTINUED**.
 
 ## Credits
 
