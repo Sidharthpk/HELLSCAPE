@@ -88,18 +88,20 @@ In hell, the dead are sorted:
 |---|---|
 | ![The city before](docs/media/trailer/prologue-city.gif) | ![Morning rain](docs/media/trailer/prologue-street.gif) |
 | **Prologue:** the city the morning before | **Rain** on the last delivery run |
-| ![The delivery van](docs/media/trailer/prologue-van.gif) | ![Home](docs/media/trailer/prologue-home.gif) |
+| ![The delivery van](docs/media/gameplay/morning-van.gif) | ![Home](docs/media/trailer/prologue-home.gif) |
 | **The night shift:** the last drops | **Home:** the block where it happens |
-| ![The city at night](docs/media/trailer/city.gif) | ![On foot](docs/media/trailer/walk.gif) |
-| **The city:** only the street lamps still work | **On foot:** you wake up in it |
-| ![The Lost](docs/media/trailer/lost.gif) | ![The Damned](docs/media/trailer/damned.gif) |
-| **The Lost** drift where they died | **The Damned** wait in the light |
-| ![The van](docs/media/trailer/van.gif) | ![Escape](docs/media/trailer/chase.gif) |
-| **Kessler & Vane Logistics:** your van | **Escape:** drive, and don't look back |
-| ![Vane](docs/media/trailer/vane.gif) | ![The burnt office](docs/media/shots/office.jpg) |
-| **Vane** is still in the office | **The burnt office** in the red city |
+| ![The city at night](docs/media/trailer/city.gif) | ![Walking the empty road in the rain](docs/media/gameplay/road-walk.gif) |
+| **The city:** only the street lamps still work | **On foot:** just you and the rain |
+| ![The van](docs/media/trailer/van.gif) | ![The bridge](docs/media/gameplay/bridge-chase.gif) |
+| **Kessler & Vane Logistics:** your van | **The bridge:** drive, and don't look back |
+| ![Vane](docs/media/gameplay/vane.gif) | ![The office](docs/media/shots/office.jpg) |
+| **Vane** is still in the office | **The office,** after hours |
 | ![The silo](docs/media/shots/silo.jpg) | ![The road out](docs/media/shots/chase.jpg) |
 | **The silo:** a long way up | **The road out:** drive for the bridge |
+| ![Vane rises](docs/media/gameplay/vane-rises.gif) | ![Vane throws cars at the van](docs/media/gameplay/vane-throw.gif) |
+| **His final form** leaps down from the office tower | **He throws** whatever he can reach |
+
+*The prologue, street and parked-van clips are from the November build.*
 
 ## Controls
 
